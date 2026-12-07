@@ -36,5 +36,6 @@ def main():
         f.write(RECIPE)
 
 
+# Gate: entry.txt must be UTF-8 text of 1 to 1000 chars.
 if __name__ == "__main__":
     main()
